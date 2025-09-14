@@ -1,0 +1,28 @@
+.product-management {
+  padding: 20px;
+  background: white;
+  border-radius: 6px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.product-management table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.product-management th,
+.product-management td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.product-management th {
+  background: #1976d2;
+  color: white;
+}

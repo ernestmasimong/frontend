@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Chicken Wings",
+    "category": "Main",
+    "price": 12.99,
+    "stock": 150,
+    "unit": "lbs",
+    "minStock": 30
+  },
+  {
+    "id": 2,
+    "name": "French Fries",
+    "category": "Side",
+    "price": 4.99,
+    "stock": 80,
+    "unit": "lbs",
+    "minStock": 20
+  },
+  {
+    "id": 3,
+    "name": "Celery Sticks",
+    "category": "Side",
+    "price": 3.99,
+    "stock": 25,
+    "unit": "lbs",
+    "minStock": 10
+  },
+  {
+    "id": 4,
+    "name": "Carrot Sticks",
+    "category": "Side",
+    "price": 3.99,
+    "stock": 22,
+    "unit": "lbs",
+    "minStock": 10
+  },
+  {
+    "id": 5,
+    "name": "Ranch Dressing",
+    "category": "Sauce",
+    "price": 0.99,
+    "stock": 15,
+    "unit": "gallons",
+    "minStock": 5
+  },
+  {
+    "id": 6,
+    "name": "Blue Cheese Dressing",
+    "category": "Sauce",
+    "price": 0.99,
+    "stock": 12,
+    "unit": "gallons",
+    "minStock": 5
+  },
+  {
+    "id": 7,
+    "name": "Buffalo Sauce",
+    "category": "Sauce",
+    "price": 0.99,
+    "stock": 18,
+    "unit": "gallons",
+    "minStock": 8
+  },
+  {
+    "id": 8,
+    "name": "BBQ Sauce",
+    "category": "Sauce",
+    "price": 0.99,
+    "stock": 16,
+    "unit": "gallons",
+    "minStock": 8
+  }
+]

@@ -1,0 +1,155 @@
+.inventory {
+  padding: 20px;
+}
+
+.inventory h1 {
+  color: #d35400;
+  margin-bottom: 30px;
+  font-size: 2.2rem;
+}
+
+.inventory-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  font-size: 1.2rem;
+  color: #7f8c8d;
+}
+
+.inventory-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.inventory-header p {
+  color: #2c3e50;
+  font-weight: 500;
+  margin: 0;
+}
+
+.add-product-btn {
+  background: #27ae60;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.add-product-btn:hover {
+  background: #219653;
+}
+
+.inventory-table-container {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.inventory-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.inventory-table th {
+  background: #34495e;
+  color: white;
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.inventory-table td {
+  padding: 15px;
+  border-bottom: 1px solid #ecf0f1;
+  color: #2c3e50;
+}
+
+.inventory-table tr:last-child td {
+  border-bottom: none;
+}
+
+.inventory-table tr.critical {
+  background: #ffebee;
+}
+
+.inventory-table tr.warning {
+  background: #fff8e1;
+}
+
+.inventory-table tr:hover {
+  background: #f8f9fa;
+}
+
+.stock-input {
+  width: 70px;
+  padding: 8px;
+  border: 1px solid #bdc3c7;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.stock-status {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.stock-status.good {
+  background: #d4edda;
+  color: #155724;
+}
+
+.stock-status.warning {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.stock-status.critical {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.edit-btn {
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 5px;
+  font-size: 0.9rem;
+}
+
+.delete-btn {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 968px) {
+  .inventory-table-container {
+    overflow-x: auto;
+  }
+  .inventory-table {
+    min-width: 900px;
+  }
+  .inventory-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .add-product-btn {
+    margin-top: 10px;
+  }
+}

@@ -1,0 +1,147 @@
+.menu {
+  padding: 20px;
+}
+
+.menu h1 {
+  color: #d35400;
+  margin-bottom: 30px;
+  font-size: 2.2rem;
+}
+
+.menu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.menu-header h2 {
+  color: #2c3e50;
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.add-item-btn {
+  background: #27ae60;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.add-item-btn:hover {
+  background: #219653;
+}
+
+.menu-category {
+  margin-bottom: 30px;
+}
+
+.menu-category h3 {
+  color: #d35400;
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+  padding-bottom: 5px;
+  border-bottom: 2px solid #ecf0f1;
+}
+
+.menu-items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.menu-item {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: space-between;
+}
+
+.menu-item.inactive {
+  opacity: 0.7;
+  background: #f8f9fa;
+}
+
+.item-info {
+  flex: 1;
+}
+
+.item-info h4 {
+  margin: 0 0 10px 0;
+  color: #2c3e50;
+  font-size: 1.2rem;
+}
+
+.item-description {
+  margin: 0 0 10px 0;
+  color: #7f8c8d;
+  font-style: italic;
+}
+
+.item-price {
+  margin: 0;
+  color: #27ae60;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.item-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.status-btn, .edit-btn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.status-btn.active {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status-btn.inactive {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.edit-btn {
+  background: #3498db;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .menu-items-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .menu-item {
+    flex-direction: column;
+  }
+  
+  .item-actions {
+    flex-direction: row;
+    margin-top: 15px;
+  }
+  
+  .menu-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .add-item-btn {
+    margin-top: 10px;
+  }
+}
